@@ -1,6 +1,6 @@
 # Plan Detallado · Proyecto Alta Montaña México 2027
 
-**Para:** Rubén "Piojo" — **De:** Fer — **Documento:** Plan de expedición v2 (reescritura) — **Ventana:** enero–diciembre 2027 — **Cumbre culminante:** Citlaltépetl (5 636 m) — 2026-12-18
+**Para:** Piojo (apodo) — **De:** Roy (apodo) — **Documento:** Plan de expedición v2 (reescritura) — **Ventana:** enero–diciembre 2027 — **Cumbre culminante:** Citlaltépetl (5 636 m) — 2026-12-18
 
 ## 1. Objetivo y criterios de éxito
 1. Cumbre del Pico de Orizaba (Citlaltépetl) vía Jamapa en diciembre, cordada segura, turnaround 11:00 h.
